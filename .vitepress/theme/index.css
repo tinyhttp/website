@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --vp-c-brand: #9e7eba;
   --vp-c-brand-1: var(--vp-c-brand);
