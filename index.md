@@ -132,6 +132,14 @@ Help support future development and make tinyhttp a sustainable open-source proj
 - [@vercel/toolbar](https://www.npmjs.com/package/@vercel/toolbar)
 - [catai](https://github.com/withcatai/catai)
 - [hyperschedule](https://github.com/hyperschedule/hyperschedule)
+- [Code.org](https://github.com/code-dot-org/marketing-sites) (`@tinyhttp/etag`)
+- [sefirot](https://github.com/globalbrain/sefirot) (`@tinyhttp/cookie`)
+- [graphql-bleeding-edge-playground](https://github.com/n1ru4l/graphql-bleeding-edge-playground)
+- [workshop-generative-color](https://github.com/mattdesl/workshop-generative-color)
+- [HowTheyVote.eu](https://github.com/HowTheyVote/howtheyvote)
+- [visulima](https://github.com/visulima/visulima) (`@tinyhttp/accepts`)
+- [openplace](https://github.com/openplaceteam/openplace)
+- [raga](https://github.com/adidahiya/raga)
 - [add your own](https://github.com/tinyhttp/tinyhttp/discussions/418)
 
 </div>
